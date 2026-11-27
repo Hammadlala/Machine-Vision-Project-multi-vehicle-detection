@@ -1,0 +1,33 @@
+
+# Python environment
+.conda/
+
+# Dataset
+3-lc-multi-vehicle-detection-challenge/multi-vehicle_kaggle_competition_starter_kit_files/data/
+
+# Dataset cache
+*.cache
+
+# Python cache
+__pycache__/
+*.pyc
+
+# 3LC local files
+.3lc/
+
+# Temporary files
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# VS Code local history
+.history/
+
+# Unused pretrained checkpoint
+yolov8n.pt
+
+# Generated submission duplicate
+3-lc-multi-vehicle-detection-challenge/multi-vehicle_kaggle_competition_starter_kit_files/submission.csv
+3-lc-multi-vehicle-detection-challenge/multi-vehicle_kaggle_competition_starter_kit_files/tables_used.txt

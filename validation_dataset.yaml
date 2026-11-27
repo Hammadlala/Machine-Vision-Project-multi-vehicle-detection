@@ -1,0 +1,12 @@
+path: 3-lc-multi-vehicle-detection-challenge/multi-vehicle_kaggle_competition_starter_kit_files
+
+train: data/train/images
+val: data/val/images
+test: data/test/images
+
+nc: 4
+names:
+  0: truck
+  1: car
+  2: van
+  3: bus
